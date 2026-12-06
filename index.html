@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat - Everyday Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Sahulat</h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#providers">Providers</a>
+                <a href="#booking">Book Service</a>
+                <a href="#my-bookings">My Bookings</a>
+            </div>
+
+            <a href="#providers" class="button">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">EVERYDAY SERVICES, MADE EASY</p>
+
+            <h1>Everything you need,<br>
+                <span>one simple app.</span>
+            </h1>
+
+            <p class="description">
+                Book trusted home services, find helpful professionals
+                and manage everyday tasks — all in one place.
+            </p>
+
+            <div class="search-box">
+                <input type="text" placeholder="What service do you need?">
+                <button class="button">Search</button>
+            </div>
+
+            <p class="trust"> Simple · Convenient · Reliable</p>
+        </div>
+
+        <div class="hero-card">
+            <div class="home-icon">⌂</div>
+            <h3>Home Services</h3>
+            <p>Help around your home, whenever you need it.</p>
+            <span class="verified"> Trusted Providers</span>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+        <p class="tagline">EXPLORE SAHULAT</p>
+        <h2>What do you need help with?</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <div class="category-icon green">⌂</div>
+                <h3>Home Services</h3>
+                <p>Repairs, cleaning and more</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon blue">＋</div>
+                <h3>Health</h3>
+                <p>Appointments and care</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon yellow">▤</div>
+                <h3>Bills & Top-ups</h3>
+                <p>Everyday payments</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon purple">✎</div>
+                <h3>Education</h3>
+                <p>Learning and tutoring</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROVIDERS -->
+    <section class="section light-section" id="providers">
+        <p class="tagline">FIND THE RIGHT HELP</p>
+        <h2>Popular Service Providers</h2>
+
+        <div class="filters">
+            <span>All Services</span>
+            <span>Plumbing</span>
+            <span>Electrician</span>
+            <span>Cleaning</span>
+            <span>All Areas</span>
+        </div>
+
+        <div class="provider-container">
+
+            <div class="provider-card">
+                <div class="avatar">AK</div>
+                <span class="verified">✓ Verified</span>
+                <h3>Ahmed Khan</h3>
+                <p>Plumbing Specialist</p>
+                <small>⌖ Gulshan-e-Iqbal, Karachi</small>
+                <div class="provider-bottom">
+                    <span class="rating">★ 4.9</span>
+                    <a href="#profile">View Profile →</a>
+                </div>
+            </div>
+
+            <div class="provider-card">
+                <div class="avatar blue-avatar">SF</div>
+                <span class="verified">✓ Verified</span>
+                <h3>Saad Faisal</h3>
+                <p>Electrician</p>
+                <small>⌖ PECHS, Karachi</small>
+                <div class="provider-bottom">
+                    <span class="rating">★ 4.8</span>
+                    <a href="#profile">View Profile →</a>
+                </div>
+            </div>
+
+            <div class="provider-card">
+                <div class="avatar yellow-avatar">MR</div>
+                <span class="verified">✓ Verified</span>
+                <h3>Maryam Raza</h3>
+                <p>Home Cleaning</p>
+                <small>⌖ North Nazimabad, Karachi</small>
+                <div class="provider-bottom">
+                    <span class="rating">★ 5.0</span>
+                    <a href="#profile">View Profile →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROVIDER PROFILE -->
+    <section class="section" id="profile">
+        <p class="tagline">MEET YOUR PROFESSIONAL</p>
+        <h2>Provider Profile</h2>
+
+        <div class="profile-card">
+            <div class="avatar large-avatar">AK</div>
+            <h3>Ahmed Khan</h3>
+            <span class="verified">✓ Verified Provider</span>
+            <p>Plumbing Specialist</p>
+
+            <div class="profile-details">
+                <div>
+                    <small>Experience</small>
+                    <strong>5+ Years</strong>
+                </div>
+
+                <div>
+                    <small>Price Range</small>
+                    <strong>PKR 1,500–5,000</strong>
+                </div>
+
+                <div>
+                    <small>Areas Served</small>
+                    <strong>Gulshan, Johar, PECHS</strong>
+                </div>
+            </div>
+
+            <p>Experienced professional for everyday home repairs and maintenance.</p>
+            <a href="#booking" class="button">Book Now</a>
+        </div>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="section light-section" id="booking">
+        <p class="tagline">LET'S GET IT DONE</p>
+        <h2>Book Your Service</h2>
+
+        <form class="booking-form">
+
+            <label>Full Name *</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="03XX XXXXXXX" required>
+
+            <label>Area *</label>
+            <input type="text" placeholder="Enter your area" required>
+
+            <label>Service Date *</label>
+            <input type="date" required>
+
+            <label>Time Slot *</label>
+            <select required>
+                <option value="">Choose a time</option>
+                <option>9 AM - 12 PM</option>
+                <option>12 PM - 3 PM</option>
+                <option>3 PM - 6 PM</option>
+            </select>
+
+            <label>Additional Notes</label>
+            <textarea rows="4" placeholder="Tell us about your service..."></textarea>
+
+            <button type="submit" class="button">Submit Booking</button>
+
+        </form>
+    </section>
+
+    <!-- MY BOOKINGS -->
+    <section class="section" id="my-bookings">
+        <p class="tagline">YOUR ACTIVITY</p>
+        <h2>My Bookings</h2>
+
+        <div class="booking-card">
+            <div>
+                <h3>Plumbing Service</h3>
+                <p>Ahmed Khan · Gulshan-e-Iqbal</p>
+                <small>12 December 2026</small>
+            </div>
+            <span class="status pending">Pending</span>
+        </div>
+
+        <div class="booking-card">
+            <div>
+                <h3>Electrical Repair</h3>
+                <p>Saad Faisal · PECHS</p>
+                <small>08 December 2026</small>
+            </div>
+            <span class="status confirmed">Confirmed</span>
+        </div>
+
+        <div class="booking-card">
+            <div>
+                <h3>Home Cleaning</h3>
+                <p>Maryam Raza · North Nazimabad</p>
+                <small>02 December 2026</small>
+            </div>
+            <span class="status completed">Completed</span>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>Sahulat</h2>
+        <p>One app for everyday services.</p>
+        <p>© 2026 Sahulat. Practice Project.</p>
+    </footer>
+
+</body>
+</html>
